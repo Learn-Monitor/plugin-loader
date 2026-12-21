@@ -168,7 +168,7 @@ public class PluginLoader extends BuiltinPlugin {
         });
     }
     public void loadAllPreloadedPlugins() {
-        pluginInfos.forEach(this::load);
+        new ArrayList<>(pluginInfos).forEach(this::load);
     }
     public void enablePlugins() {
         LOGGER.info("Enabling plugins...");

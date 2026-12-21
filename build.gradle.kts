@@ -31,6 +31,9 @@ dependencies {
 
     testImplementation("org.junit.jupiter:junit-jupiter:5.13.4") // using JUnit 5 (latest)
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    testImplementation("org.slf4j:slf4j-api:2.0.13")
+    testRuntimeOnly("org.slf4j:slf4j-nop:2.0.13")
+    testImplementation("igs-landstuhl:student-database:v2.0.0")
 }
 
 tasks.test {
